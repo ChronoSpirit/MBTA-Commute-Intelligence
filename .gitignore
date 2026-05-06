@@ -1,0 +1,31 @@
+# DO NOT COMMIT
+.env
+.env.local
+*.pem
+
+# Database, Grows and always changes
+data/mbta.db
+data/mbta.db-shm
+data/mbta.db-wal
+data/cron.log
+
+# Python
+__pychase__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS stuff
+.DS_Store
+Thumbs.db
+desktop.ini
